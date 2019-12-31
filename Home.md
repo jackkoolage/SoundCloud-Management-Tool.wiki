@@ -6,5 +6,5 @@ Welcome to the SoundCloud-Management-Tool wiki!
 
 ![https://i.gyazo.com/2b4719c49aed20eb5cdecac06bc5e708.png](https://i.gyazo.com/2b4719c49aed20eb5cdecac06bc5e708.png)
 
-advanced search
+advanced search (low bandwidth mode)
 ![https://i.gyazo.com/280d4f00aace03657192a4c6d1b51ff0.png](https://i.gyazo.com/280d4f00aace03657192a4c6d1b51ff0.png)
